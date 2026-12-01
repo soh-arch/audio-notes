@@ -1,0 +1,73 @@
+<title>Anthropic、次期モデルの事前学習を延期 Amodei氏が「AIの速度制限」法制化を提言</title>
+<link rel="icon" type="image/svg+xml" href="../icon-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../icon-v2-32.png">
+<link rel="apple-touch-icon" href="../icon-v2-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --bg:#EDEFEF; --surface:#FFFFFF; --surface-2:#F5F6F6;
+    --ink:#1B1F23; --ink-soft:#4B5259; --ink-faint:#818A8E;
+    --accent:#2C5F63; --accent-ink:#0F3A3D; --rule:#D7DAD9;
+    --shadow: 0 1px 2px rgba(20,24,25,0.04), 0 8px 24px -12px rgba(20,24,25,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+      --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+      --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+    --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+    --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  *{ box-sizing:border-box; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Zen Kaku Gothic New",sans-serif; -webkit-font-smoothing:antialiased; }
+  .shell{ max-width:720px; margin:0 auto; padding:36px 20px 96px; }
+  .kicker{ font-size:12px; color:var(--ink-faint); letter-spacing:.04em; margin-bottom:10px; }
+  .kicker a{ color:var(--ink-faint); }
+  article.paper{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    box-shadow:var(--shadow); padding:44px clamp(20px,6vw,64px) 56px;
+  }
+  h1.title{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:30px; text-wrap:balance;
+    margin:0 0 26px; padding-bottom:18px; border-bottom:2px solid var(--accent); }
+  .doc{ font-family:"Noto Serif JP","Shippori Mincho",serif; font-size:17px; line-height:2; color:var(--ink); }
+  .doc h3{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:19px; color:var(--accent-ink);
+    margin:38px 0 14px; text-wrap:balance; }
+  .doc h3:first-child{ margin-top:0; }
+  .doc p{ margin:0 0 22px; }
+  footer{ text-align:center; font-size:11.5px; color:var(--ink-faint); padding-top:22px; }
+  footer a{ color:var(--ink-faint); }
+</style>
+
+<div class="shell">
+  <p class="kicker">soh-arch/audio-notes · <a href="https://github.com/soh-arch/audio-notes/blob/main/anthropic-pretraining-delay-2026.md">GitHubで開く</a></p>
+  <article class="paper">
+    <h1 class="title">Anthropic、次期モデルの事前学習を延期 Amodei氏が「AIの速度制限」法制化を提言</h1>
+    <div class="doc">
+<p>このノートでは、アンソロピックが次世代モデルの事前学習開始を延期したという発表を取り上げます。内容は3つです。第1に、延期と新モデル公開停止の中身です。第2に、延期期間中に進める安全対策です。第3に、ダリオ・アモデイ最高経営責任者が提案した法規制の原則と、それに対する批判です。</p>
+<h3 id="延期と公開停止の中身">延期と公開停止の中身</h3>
+<p>アンソロピックは、次期モデルの事前学習の開始を少なくとも6週間遅らせました。当初は11月に始める予定でしたが、開始は1月にずれ込みます。これは、アモデイ氏が11月30日に公開したエッセイ「フロンティアのペースを制御しなければならない、パート2」で明らかにしたものです。</p>
+<p>延期の理由は2つあります。1つ目は、モデルの重み、つまり学習済みモデルの中身そのものを盗難から守るセキュリティの強化です。2つ目は、モデルを人間の意図に沿わせるアラインメントの質の向上です。アモデイ氏は、この延期は安全上やセキュリティ上の事故が理由ではなく、予防的な措置だと強調しています。そのうえで、1月の時点で進捗に満足できなければ、延期をさらに延長するとしています。</p>
+<p>延期は事前学習だけではありません。アンソロピックは、新しいフロンティアモデルの一般公開も一時停止しました。理由は、悪用を検知する分類器の性能を、より強力なモデルに見合う水準まで高めるためです。この結果、いくつかのモデルの公開が後ろ倒しになりました。さらに、新しいフロンティアモデルを社内で全面的に使うことも、監視体制が整うまで制限しています。</p>
+<p>人員面では、強化学習、事前学習、推論の各チームから100人を超える技術者が、アラインメント、セキュリティ、監視、安全対策のプロジェクトへ移されました。一方で、小規模な社内研究開発は続けています。アモデイ氏はこれによって、遅れの一部は取り戻せるものの、大部分は取り戻せないと書いています。なお、エッセイが述べているのは学習開始の時期であり、次期モデルの公開日は示されていません。</p>
+<h3 id="延期期間中に進める安全対策">延期期間中に進める安全対策</h3>
+<p>延期期間中の対策として、アンソロピックは主に4つを挙げています。第1に、最も機密性の高いモデル専用の、厳しく隔離された計算クラスターの構築です。第2に、社内システムの脆弱性の発見と修正です。ザ・デコーダーの報道によると、同社は自社モデルを使って1万8000件を超える脆弱性を見つけて修正したとしています。第3に、外部のソフトウェア依存を、クロードで構築した社内ツールに置き換えることです。第4に、強化学習の環境と事前学習データを整理し、アラインメントの質を高めることです。</p>
+<p>自社の約束として、新しい試みも導入しました。新しいフロンティアモデルを学習し終えてから14日間は、そのモデルを次のモデルの能力を高める研究に使わないというものです。ただし、安全性やアラインメントの研究はこの制限の対象外です。また、リスク評価の対象を商用公開だけでなく社内での学習と利用にも広げ、報告を取締役会、長期利益信託、外部評価機関に上げるとしています。</p>
+<h3 id="法規制に向けた5つの原則">法規制に向けた5つの原則</h3>
+<p>アモデイ氏は延期の発表と合わせて、フロンティア開発企業だけを対象とする法規制の5つの原則を提案しました。</p>
+<p>第1は、リスク評価の義務化です。カリフォルニア州のエスビー53や、ニューヨーク州の同種の法律を強化し、社内での学習と利用まで対象に広げ、重大インシデントの公表を求めます。第2は、政府による試験と停止権限です。生物兵器、サイバー攻撃、制御喪失、国家安全保障の各リスクについて試験を義務付け、公開だけでなく社内の学習も止められる権限を政府に与えます。第3は、外部評価者の常駐です。連邦準備制度による銀行監督をモデルに、社員に近いアクセス権を持つ評価者を企業内に置きます。</p>
+<p>第4は、制御棒と名付けられた待機期間です。大幅に能力の高いモデルができた場合、そのモデルを次世代モデルの開発に使うまでに60日から90日の法定待機期間を設けます。狙いは、エーアイが人間を介さずに自らの後継モデルを作り続ける、完全な再帰的自己改善を防ぐことにあります。第5は、安全基準に基づくペース配分です。シーエーアイエスアイのような専門機関が能力の閾値を定め、安全対策が追いつかない場合は学習そのものを事前に止められるようにします。</p>
+<p>このほかアモデイ氏は、連邦法は州法を無効にするのではなく最低基準とすべきだと主張しました。全面的な開発停止は非現実的だとして退けています。また、半導体と製造装置の輸出規制の強化や、中国からのデータセンターへの遠隔アクセスの禁止も支持しています。</p>
+<h3 id="批判と評価">批判と評価</h3>
+<p>この提案には批判も出ています。シヴエーアイの研究責任者アンドリュー・ユン氏は、自社の14日間も、提案の60日から90日も短すぎると指摘しました。その政策では、業界が危険な一線に近づくことを止められないという主張です。</p>
+<p>また、独立評価機関のメーターは、アンソロピックの能力向上の速度が過去1年でほぼ2倍になり、その主因は自社のエーアイの活用だと分析しました。ただし、メーターが重要と考えた証拠の多くは、商業上の機密を理由にアンソロピックが黒塗りにしています。</p>
+<p>さらに、ローエーアイのチャーリー・ブロック氏は、同社のロビー活動の実績から、強い安全規制にはこれからも反対するだろうと予測しています。実際にアンソロピックは過去に、カリフォルニア州の法案エスビー1047の事前規制に反対した経緯があります。この点について同社の広報担当者は、事前規制に対する立場は年を追って変わってきたと説明しています。</p>
+    </div>
+  </article>
+  <footer>このページは静的HTMLとして生成されています。</footer>
+</div>
