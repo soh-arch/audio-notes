@@ -1,0 +1,72 @@
+<title>Amazon、初の自社開発オープンウェイトモデル「Ergo」を公開</title>
+<link rel="icon" type="image/svg+xml" href="../icon-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../icon-v2-32.png">
+<link rel="apple-touch-icon" href="../icon-v2-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --bg:#EDEFEF; --surface:#FFFFFF; --surface-2:#F5F6F6;
+    --ink:#1B1F23; --ink-soft:#4B5259; --ink-faint:#818A8E;
+    --accent:#2C5F63; --accent-ink:#0F3A3D; --rule:#D7DAD9;
+    --shadow: 0 1px 2px rgba(20,24,25,0.04), 0 8px 24px -12px rgba(20,24,25,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+      --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+      --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+    --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+    --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  *{ box-sizing:border-box; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Zen Kaku Gothic New",sans-serif; -webkit-font-smoothing:antialiased; }
+  .shell{ max-width:720px; margin:0 auto; padding:36px 20px 96px; }
+  .kicker{ font-size:12px; color:var(--ink-faint); letter-spacing:.04em; margin-bottom:10px; }
+  .kicker a{ color:var(--ink-faint); }
+  article.paper{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    box-shadow:var(--shadow); padding:44px clamp(20px,6vw,64px) 56px;
+  }
+  h1.title{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:30px; text-wrap:balance;
+    margin:0 0 26px; padding-bottom:18px; border-bottom:2px solid var(--accent); }
+  .doc{ font-family:"Noto Serif JP","Shippori Mincho",serif; font-size:17px; line-height:2; color:var(--ink); }
+  .doc h3{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:19px; color:var(--accent-ink);
+    margin:38px 0 14px; text-wrap:balance; }
+  .doc h3:first-child{ margin-top:0; }
+  .doc p{ margin:0 0 22px; }
+  footer{ text-align:center; font-size:11.5px; color:var(--ink-faint); padding-top:22px; }
+  footer a{ color:var(--ink-faint); }
+</style>
+
+<div class="shell">
+  <p class="kicker">soh-arch/audio-notes · <a href="https://github.com/soh-arch/audio-notes/blob/main/amazon-ergo-open-weight-model.md">GitHubで開く</a></p>
+  <article class="paper">
+    <h1 class="title">Amazon、初の自社開発オープンウェイトモデル「Ergo」を公開</h1>
+    <div class="doc">
+<h3 id="概要">概要</h3>
+<p>アマゾン・ウェブ・サービスは12月1日、ラスベガスで開催中の年次イベント、リインベントで、自社開発のオープンウェイトモデル、エルゴを発表しました。アマゾンが自社で開発したオープンウェイトモデルを公開するのは、これが初めてです。ここでは、モデルの中身と提供形態、新しい推論用チップ、そして中国製モデルをめぐる規制の動きという3つの点を整理します。</p>
+<h3 id="モデルの規模と性能">モデルの規模と性能</h3>
+<p>エルゴのパラメーター数は、テッククランチの報道では1.1兆です。一方で、調査会社のコンステレーション・リサーチは1.2兆から1.3兆としており、数字は報道によって食い違っています。用途としては、エージェント型のコーディングを主な対象としています。</p>
+<p>性能については、アマゾン自身の社内評価が根拠です。アマゾンによれば、この評価は学習に使っていない社内の非公開データで行いました。その結果、エルゴは比較したオープンウェイトモデルをすべて上回った一方で、最新のクローズドモデルには及ばなかったとしています。一部のメディアは、コーディング系の一部のベンチマークで最新のクローズドモデルを上回ったと報じていますが、アマゾン自身の説明は全体としてクローズドモデルに届かないというものです。いずれも外部による独立した検証はまだありません。アマゾンの幹部であるピーター・デサンティス氏は、エルゴを「企業が今日行う仕事の大半において、最先端をリードするモデル」と表現しています。</p>
+<h3 id="提供形態と価格">提供形態と価格</h3>
+<p>エルゴの重みは、ハギングフェイスから無料でダウンロードでき、改変や商用製品への組み込みも可能です。ただし、ライセンスは一般的な寛容型のオープンソースライセンスではありません。アマゾン独自の、エルゴ・オープンウェイト・ライセンスという条件付きのライセンスが適用されます。</p>
+<p>クラウド上では、アマゾンのベッドロックというサービスを通じて提供され、自社チップのトレイニアム3上で動きます。速度は毎秒400トークンを超えるとされています。価格は、入力100万トークンあたり1ドル、出力100万トークンあたり3ドルです。この水準は、多くの競合モデルより安いと報じられています。また、アマゾンの開発ツールであるキロからも利用できます。</p>
+<h3
+id="新チップトレイニアム3エスアール">新チップ「トレイニアム3エスアール」</h3>
+<p>アマゾンは同時に、エルゴを高速で動かすための新しい構成を試験中だと明らかにしました。具体的には、トレイニアム3に、エスラムと呼ばれる高速な記憶素子を搭載した2つ目のチップ、トレイニアム3エスアールを組み合わせる構成です。アマゾンによれば、この構成での出力速度は毎秒2200トークンに達します。ただし、これはプレビュー段階の高速モードという位置づけです。デサンティス氏は、この開発に半導体企業のセレブラスは関与していないと述べました。アマゾンは将来、エルゴ以外のモデルもベッドロック経由でトレイニアム3エスアール上で動かせるようにする計画です。</p>
+<h3
+id="背景にある中国製モデルへの規制リスク">背景にある中国製モデルへの規制リスク</h3>
+<p>今回の発表の背景には、中国製のオープンモデルをめぐる規制の不確実性があります。ベッドロックではすでに、ディープシーク、ミニマックス、ジー・ドット・エーアイといった中国企業のオープンモデルが提供されています。中国製モデルは、最新の米国製モデルに性能で及ばない場合があるものの、低価格で人気を集めてきました。</p>
+<p>一方で、米国政府は中国製モデルへの規制を検討しています。アクシオスは7月、米商務省が中国のエーアイ研究所をエンティティリスト、つまり取引制限の対象リストに加えることを検討したと報じました。これが実現すると、米国企業が中国のオープンモデルを使うには許可が必要になります。さらにロイターは11月18日、米政権が企業に対し、中国製モデルの利用をウェブサイトで開示させる案を検討したと報じました。デサンティス氏は、顧客が「セキュリティや規制、サプライチェーンへのアクセスをめぐる不確実性」を懸念していると述べています。したがって、エルゴは中国製モデルの代替となる米国製の安価なオープンウェイトモデルとして位置づけられています。</p>
+<h3 id="競争環境">競争環境</h3>
+<p>オープンウェイトモデルの分野には、すでにエヌビディア、メタ、グーグル、シンキング・マシンズ・ラボ、リフレクション・エーアイが参入しています。エヌビディアは同じ日に、エージェント向けのオープンウェイトモデル群、ネモトロン4を発表しました。また、アマゾンはこれまで自社のノバというモデル群を展開してきましたが、公開のランキングでは上位に入っていません。アマゾンはクラウド事業でマイクロソフト、グーグル、コアウィーブと競っており、エルゴは自社チップとクラウドへ顧客を呼び込む手段にもなります。</p>
+    </div>
+  </article>
+  <footer>このページは静的HTMLとして生成されています。</footer>
+</div>
