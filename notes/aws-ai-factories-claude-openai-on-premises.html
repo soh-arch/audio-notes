@@ -1,0 +1,72 @@
+<title>AWS AI Factories、ClaudeとOpenAIのモデルを顧客データセンターで提供へ</title>
+<link rel="icon" type="image/svg+xml" href="../icon-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../icon-v2-32.png">
+<link rel="apple-touch-icon" href="../icon-v2-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --bg:#EDEFEF; --surface:#FFFFFF; --surface-2:#F5F6F6;
+    --ink:#1B1F23; --ink-soft:#4B5259; --ink-faint:#818A8E;
+    --accent:#2C5F63; --accent-ink:#0F3A3D; --rule:#D7DAD9;
+    --shadow: 0 1px 2px rgba(20,24,25,0.04), 0 8px 24px -12px rgba(20,24,25,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+      --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+      --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+    --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+    --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  *{ box-sizing:border-box; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Zen Kaku Gothic New",sans-serif; -webkit-font-smoothing:antialiased; }
+  .shell{ max-width:720px; margin:0 auto; padding:36px 20px 96px; }
+  .kicker{ font-size:12px; color:var(--ink-faint); letter-spacing:.04em; margin-bottom:10px; }
+  .kicker a{ color:var(--ink-faint); }
+  article.paper{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    box-shadow:var(--shadow); padding:44px clamp(20px,6vw,64px) 56px;
+  }
+  h1.title{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:30px; text-wrap:balance;
+    margin:0 0 26px; padding-bottom:18px; border-bottom:2px solid var(--accent); }
+  .doc{ font-family:"Noto Serif JP","Shippori Mincho",serif; font-size:17px; line-height:2; color:var(--ink); }
+  .doc h3{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:19px; color:var(--accent-ink);
+    margin:38px 0 14px; text-wrap:balance; }
+  .doc h3:first-child{ margin-top:0; }
+  .doc p{ margin:0 0 22px; }
+  footer{ text-align:center; font-size:11.5px; color:var(--ink-faint); padding-top:22px; }
+  footer a{ color:var(--ink-faint); }
+</style>
+
+<div class="shell">
+  <p class="kicker">soh-arch/audio-notes · <a href="https://github.com/soh-arch/audio-notes/blob/main/aws-ai-factories-claude-openai-on-premises.md">GitHubで開く</a></p>
+  <article class="paper">
+    <h1 class="title">AWS AI Factories、ClaudeとOpenAIのモデルを顧客データセンターで提供へ</h1>
+    <div class="doc">
+<p>この原稿では、アマゾン・ウェブ・サービスが年次イベントのリインベントで発表した、最先端のエーアイモデルを顧客自身のデータセンターで動かす取り組みを扱います。まず発表の中身を説明します。次に、エーアイ・ファクトリーズと呼ばれる仕組みと、データを守るための技術を整理します。最後に、導入企業の顔ぶれと、残っている不明点を述べます。</p>
+<h3 id="発表の概要">発表の概要</h3>
+<p>アマゾン・ウェブ・サービスとアンソロピックは、12月2日、企業が自社のデータセンターでクロードを動かせるようにすると発表しました。クロードがオンプレミス、つまり顧客の施設内で提供されるのは、これが初めてです。提供はエーアイ・ファクトリーズというサービスと、モデル利用基盤のアマゾン・ベッドロックを通じて行われます。</p>
+<p>報道によれば、対象となるモデルはクロードのオーパス、ソネット、ハイク、そしてフェイブルです。推論の処理は顧客の施設内で完結します。また、クロード・コードなどのアプリケーションも、この環境のベッドロック上で動かせるとされています。さらに両社は、クロードを使ったエージェントを自社のアマゾン・ウェブ・サービス環境の中で動かす、クロード・マネージド・エージェンツ・フォー・ベッドロックも発表しました。こちらはプレビュー段階です。</p>
+<p>一方、オープンエーアイも前日の12月1日に、同じ仕組みで自社モデルを顧客のデータセンターに持ち込むと発表しました。ただし、オープンエーアイは提供開始の時期も、対象モデルも明らかにしていません。</p>
+<h3
+id="エーアイファクトリーズの仕組み">エーアイ・ファクトリーズの仕組み</h3>
+<p>エーアイ・ファクトリーズは、以前はプライベートクラウドと呼ばれていたサービスです。役割分担は明確です。顧客は、データセンターの場所と電力を用意します。アマゾン・ウェブ・サービスは、計算用のチップ、ネットワーク、ストレージ、データベースなどを設置し、運用まで担います。チップは、自社開発のトレイニアム、エヌビディアのジーピーユー、またはその両方から選べます。</p>
+<p>導入には、データセンターの引き渡しから3か月から6か月ほどかかると、アマゾン・ウェブ・サービスは説明しています。価格は顧客ごとの個別見積もりです。1つの施設は、1社か、政府の主権エーアイ計画のような信頼できる特定のグループだけが使います。</p>
+<h3 id="データを守る仕組み">データを守る仕組み</h3>
+<p>アンソロピックがオンプレミス提供に同意した理由の1つは、ナイトロ・ブイ・セブンと呼ばれる新しい自社ハードウェアにあると、アマゾンは説明しています。ナイトロ・ブイ・セブンは処理を隔離し、運用担当者がチップに一切触れられないようにします。その結果、顧客の入力、出力、アップロードしたファイルには、アマゾン・ウェブ・サービスもモデル提供元もアクセスできないとされます。また両社とも、こうした利用の過程で生じるデータをモデルの学習や競合製品の開発に使わないとしています。</p>
+<p>ただし、完全に外部から切り離された環境ではありません。各施設は親となるアマゾン・ウェブ・サービスのリージョン、つまり地域ごとのデータセンター群に接続され、そのリージョンの管理画面から運用されます。プレビュー段階の親リージョンがどこになるかは、まだ公表されていません。また、エージェント機能の会話履歴などが施設内で処理されるかどうかも、両社はまだ明らかにしていません。</p>
+<h3 id="狙いと導入企業">狙いと導入企業</h3>
+<p>この取り組みの背景には、企業の間で、自社のハードウェアで動かせるオープンウェイトモデルの採用が広がっていることがあります。これらの企業は、外部のエーアイ企業を信頼しなくて済む点を重視しています。今回の発表により、アンソロピックは非公開の独自モデルを、厳しい規制下にある大組織のデータセンターに置けるようになります。従来は入り込めなかった領域です。なお、アマゾン・ウェブ・サービスは、アンソロピックの要件を満たすのは自社だけだと主張していますが、これはアマゾン側の説明です。</p>
+<p>初期の顧客としては3社が挙がっています。1社目はトルコの銀行アクバンクで、データを国内に置くことを求める規制が関心の理由です。2社目はブラジルのリーガルテック企業フォーレックスです。3社目はブラジルのエネルギー大手ペトロブラスで、実現可能性と採算をまだ評価している段階です。</p>
+<h3 id="オープンエーアイ側の発表">オープンエーアイ側の発表</h3>
+<p>オープンエーアイは同じ発表の中で、サイバーセキュリティ分野での協力も打ち出しました。具体的には、ジーピーティー・シックス・サイバーなどのセキュリティ向けモデルを、対象となる顧客にベッドロック経由で提供します。また、重要な社会基盤を担う業界の顧客に対して、合計で最大2500万ドル、1社あたり5万ドルのクレジットを提供します。このクレジットの期限は2027年3月31日です。オープンエーアイによれば、同社のモデルは、ベッドロック上で他のどの提供元よりも速く利用が伸びており、その期間は半年に満たないとしています。</p>
+    </div>
+  </article>
+  <footer>このページは静的HTMLとして生成されています。</footer>
+</div>
