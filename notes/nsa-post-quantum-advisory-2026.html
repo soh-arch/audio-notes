@@ -1,0 +1,77 @@
+<title>NSA、耐量子暗号への即時移行を勧告 AmazonやAppleなど8社が共同声明</title>
+<link rel="icon" type="image/svg+xml" href="../icon-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../icon-v2-32.png">
+<link rel="apple-touch-icon" href="../icon-v2-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --bg:#EDEFEF; --surface:#FFFFFF; --surface-2:#F5F6F6;
+    --ink:#1B1F23; --ink-soft:#4B5259; --ink-faint:#818A8E;
+    --accent:#2C5F63; --accent-ink:#0F3A3D; --rule:#D7DAD9;
+    --shadow: 0 1px 2px rgba(20,24,25,0.04), 0 8px 24px -12px rgba(20,24,25,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+      --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+      --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+    --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+    --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  *{ box-sizing:border-box; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Zen Kaku Gothic New",sans-serif; -webkit-font-smoothing:antialiased; }
+  .shell{ max-width:720px; margin:0 auto; padding:36px 20px 96px; }
+  .kicker{ font-size:12px; color:var(--ink-faint); letter-spacing:.04em; margin-bottom:10px; }
+  .kicker a{ color:var(--ink-faint); }
+  article.paper{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    box-shadow:var(--shadow); padding:44px clamp(20px,6vw,64px) 56px;
+  }
+  h1.title{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:30px; text-wrap:balance;
+    margin:0 0 26px; padding-bottom:18px; border-bottom:2px solid var(--accent); }
+  .doc{ font-family:"Noto Serif JP","Shippori Mincho",serif; font-size:17px; line-height:2; color:var(--ink); }
+  .doc h3{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:19px; color:var(--accent-ink);
+    margin:38px 0 14px; text-wrap:balance; }
+  .doc h3:first-child{ margin-top:0; }
+  .doc p{ margin:0 0 22px; }
+  footer{ text-align:center; font-size:11.5px; color:var(--ink-faint); padding-top:22px; }
+  footer a{ color:var(--ink-faint); }
+</style>
+
+<div class="shell">
+  <p class="kicker">soh-arch/audio-notes · <a href="https://github.com/soh-arch/audio-notes/blob/main/nsa-post-quantum-advisory-2026.md">GitHubで開く</a></p>
+  <article class="paper">
+    <h1 class="title">NSA、耐量子暗号への即時移行を勧告 AmazonやAppleなど8社が共同声明</h1>
+    <div class="doc">
+<h3 id="概要">概要</h3>
+<p>アメリカの国家安全保障局、エヌエスエーが、12月2日に暗号の移行を急ぐよう求める勧告を出しました。背景には、最先端のエーアイ企業が非公開で伝えた、暗号に関わる新たな発見があります。この原稿では、勧告の中身、大手テクノロジー企業8社の共同声明、そして市場の反応の3点を順に説明します。</p>
+<h3 id="勧告の中身">勧告の中身</h3>
+<p>エヌエスエーの勧告は、国家安全保障システムを保有、運用、納入する事業者に向けたものです。求めているのは、耐量子暗号への移行を直ちに加速することです。耐量子暗号とは、将来の量子コンピューターでも解読できないよう設計された暗号方式のことです。</p>
+<p>エヌエスエーは、最先端のエーアイ企業が、現在使われている一部の暗号方式に影響する発見を政府に非公開で伝えたと説明しました。ただし、どのアルゴリズムが影響を受けるのか、どの企業が何を見つけたのかは明らかにしていません。</p>
+<p>勧告が求める具体的な行動は4つあります。第1に、公開鍵暗号や電子署名、ファームウェアの検証がどこで使われているかを洗い出すことです。第2に、公開鍵の基盤を刷新することです。第3に、更新できない機器を選別し、交換や切り離しを計画することです。第4に、通信の暗号化をティーエルエス1.3に移し、承認された設定で運用することです。</p>
+<p>期限の面では、国家安全保障システムの新規調達で耐量子アルゴリズムの採用が求められるのが2027年1月1日からです。今回の勧告は、その期限のちょうど30日前に出されました。また、連邦政府全体の移行期限は、2026年の大統領令によって2035年から2030年に前倒しされています。</p>
+<h3
+id="差し迫った脅威ではないという但し書き">「差し迫った脅威ではない」という但し書き</h3>
+<p>一方で、エヌエスエー、サイバーセキュリティ・インフラストラクチャー安全保障庁、そしてホワイトハウスの国家サイバー長官室は共同声明を出しました。この共同声明は、今回のエーアイによる進展は、現在使われている暗号に対して「差し迫った広範な脅威ではない」としています。同時に、機密情報を守る暗号システムにとって「重大な脅威」だとも述べており、表現には揺れがあります。</p>
+<p>なお、今週月曜日には、アンソロピックが格子暗号に関する4本の論文を公開しています。この論文は、アメリカ国立標準技術研究所が定めた耐量子暗号の標準、エムエル・ケムとエムエル・ディーエスエーの数学的な土台に関わるものです。ただし、政府の警告がこの論文を指しているのかどうかは確認されていません。報道の中には、政府への説明は論文とは別のものだとする見方もあります。</p>
+<p>今すぐ動く理由として挙げられているのが、「今収集して、後で解読する」という攻撃です。これは、敵対者が暗号化されたデータを今のうちに集めておき、将来解読できるようになった時点で中身を読むという手口です。</p>
+<h3 id="大手8社の共同声明">大手8社の共同声明</h3>
+<p>勧告を受けて、アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、オープンエーアイ、オラクルの8社が、異例の共同声明を出しました。8社は「アメリカ政府の指針を強く支持する」と表明しました。そのうえで、各組織に対し、アメリカ国立標準技術研究所の耐量子暗号標準へできるだけ早く移行するよう呼びかけました。ただし、8社のうちどの企業が政府から説明を受けたのかは示されていません。</p>
+<p>クラウドフレアのマシュー・プリンス最高経営責任者は、「これを無視してはならない。過小評価してもならない」と述べました。さらに、「これはもう訓練ではない」とも語りました。一方で、問題となる手法が公になるまでには時間があるとの見方も示しています。グーグルのスンダー・ピチャイ最高経営責任者は、業界が結束して移行を進めることを歓迎しました。</p>
+<p>イギリスの国家サイバーセキュリティセンターも反応しています。同センターのリチャード・ホーン長官は、推奨された設定の採用を求めつつ、移行は「落ち着いた手順で」進めるべきだと述べました。</p>
+<h3 id="市場の反応">市場の反応</h3>
+<p>市場では、反応が分かれました。まず、暗号資産のビットコインが急落しました。12月3日には、取引時間中に一時11パーセントから15パーセント下げ、5万1000ドル前後と2年あまりぶりの安値をつけました。暗号資産市場全体では、24時間でおよそ1000億ドルが失われたと報じられています。</p>
+<p>もっとも、どの声明もビットコインや特定の暗号方式が直ちに破られたとは述べていません。このため、売りは過剰反応だとする専門家の声もあります。ビットコインの署名規格の共同執筆者であるヨナス・ニック氏は、根拠は乏しいと指摘しました。</p>
+<p>これに対して、サイバーセキュリティ関連株は買われました。12月3日の取引開始前には、クラウドストライク、パロアルトネットワークス、アイビーエム、イオンキューが6パーセントから10パーセント上昇し、クラウドフレアもおよそ10パーセント上昇しました。</p>
+<h3 id="今後の焦点">今後の焦点</h3>
+<p>今後の焦点は、エーアイ企業が政府に伝えた発見の中身が、どこまで明らかになるかです。アメリカ下院国土安全保障委員会の議員2人は、アンソロピックとオープンエーアイに対し、非公開の説明会を開くよう求めています。今回の動きは、暗号の安全性をめぐる時間軸が、量子コンピューターだけでなくエーアイの進歩によっても縮まりうることを示しています。</p>
+    </div>
+  </article>
+  <footer>このページは静的HTMLとして生成されています。</footer>
+</div>
