@@ -1,0 +1,77 @@
+<title>OpenAIとAnthropic、未公開モデルが暗号の弱点を発見と共同声明 米政府は研究の一時停止を要請か</title>
+<link rel="icon" type="image/svg+xml" href="../icon-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../icon-v2-32.png">
+<link rel="apple-touch-icon" href="../icon-v2-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --bg:#EDEFEF; --surface:#FFFFFF; --surface-2:#F5F6F6;
+    --ink:#1B1F23; --ink-soft:#4B5259; --ink-faint:#818A8E;
+    --accent:#2C5F63; --accent-ink:#0F3A3D; --rule:#D7DAD9;
+    --shadow: 0 1px 2px rgba(20,24,25,0.04), 0 8px 24px -12px rgba(20,24,25,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+      --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+      --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14181A; --surface:#1C2225; --surface-2:#20282B;
+    --ink:#E8EAEA; --ink-soft:#ABB3B6; --ink-faint:#6E787B;
+    --accent:#6FBFC2; --accent-ink:#CDEEEF; --rule:#2A3134;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  *{ box-sizing:border-box; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Zen Kaku Gothic New",sans-serif; -webkit-font-smoothing:antialiased; }
+  .shell{ max-width:720px; margin:0 auto; padding:36px 20px 96px; }
+  .kicker{ font-size:12px; color:var(--ink-faint); letter-spacing:.04em; margin-bottom:10px; }
+  .kicker a{ color:var(--ink-faint); }
+  article.paper{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    box-shadow:var(--shadow); padding:44px clamp(20px,6vw,64px) 56px;
+  }
+  h1.title{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:30px; text-wrap:balance;
+    margin:0 0 26px; padding-bottom:18px; border-bottom:2px solid var(--accent); }
+  .doc{ font-family:"Noto Serif JP","Shippori Mincho",serif; font-size:17px; line-height:2; color:var(--ink); }
+  .doc h3{ font-family:"Shippori Mincho",serif; font-weight:700; font-size:19px; color:var(--accent-ink);
+    margin:38px 0 14px; text-wrap:balance; }
+  .doc h3:first-child{ margin-top:0; }
+  .doc p{ margin:0 0 22px; }
+  footer{ text-align:center; font-size:11.5px; color:var(--ink-faint); padding-top:22px; }
+  footer a{ color:var(--ink-faint); }
+</style>
+
+<div class="shell">
+  <p class="kicker">soh-arch/audio-notes · <a href="https://github.com/soh-arch/audio-notes/blob/main/openai-anthropic-crypto-joint-statement-2026.md">GitHubで開く</a></p>
+  <article class="paper">
+    <h1 class="title">OpenAIとAnthropic、未公開モデルが暗号の弱点を発見と共同声明 米政府は研究の一時停止を要請か</h1>
+    <div class="doc">
+<p>この原稿では、オープンエーアイとアンソロピックが12月5日に出した暗号に関する共同声明を取り上げます。内容は3つです。第1に、共同声明で両社が何を明らかにしたか。第2に、翌6日にアクシオスが報じた、米国政府による研究の一時停止要請。第3に、市場や他の組織への波及と、まだ分かっていない点です。</p>
+<h3 id="共同声明の中身">共同声明の中身</h3>
+<p>12月5日の土曜日、オープンエーアイとアンソロピックは共同声明を出しました。両社の研究者は、未公開モデルを試験する中で、インターネットを守る暗号の一部に弱点を見つけたと説明しています。両社はそれぞれ独立に発見し、いずれも連邦政府に報告したとしています。</p>
+<p>声明によると、弱点は暗号を支える数学そのものにあり、以前から存在していたものです。そのうえで両社は、公衆にとって差し迫った脅威ではないと強調しました。また、米国国立標準技術研究所、略してエヌアイエスティーが定めた耐量子暗号の標準には影響しないとしています。耐量子暗号とは、将来の量子コンピューターでも解読されにくいように設計された新しい暗号方式のことです。</p>
+<p>さらに両社は、自社のシステムを耐量子暗号へ移す時期を前倒しします。移行の完了目標は2027年の前半で、重要なシステムはそれより早く移します。従来は数年先とされていた計画を大幅に早めた形です。一方で、発見の詳細へのアクセスは制限し、手法は公表しない方針です。</p>
+<h3
+id="つの発見と名指しされない標準">2つの発見と、名指しされない標準</h3>
+<p>報道を整理すると、今回の話には2種類の発見が含まれます。1つ目は、アンソロピックがすでに公開した論文です。この論文は、今後導入が予定されている耐量子暗号のうち2つの方式に、理論上の弱点があると主張しています。ただし、それを実際に突ける量子コンピューターはまだ存在しません。</p>
+<p>2つ目は、公表されていない発見です。こちらは現在使われている暗号の標準の一部に関わるとされます。ただし、両社も政府も、どの標準なのかを明らかにしていません。数学的な前提を弱める程度なのか、完全に破るものなのかも示されていません。この情報の空白が、アールエスエー暗号や楕円曲線暗号が破られたのではないかという憶測を、ネット上で広げる原因になりました。</p>
+<h3 id="声明に至る経緯">声明に至る経緯</h3>
+<p>この共同声明の前段には、国家安全保障局、略してエヌエスエーの動きがあります。エヌエスエーは12月2日、企業名を挙げずに、耐量子暗号への移行を直ちに加速するよう求める勧告を出しました。両社は今回の声明で、この勧告が指していた情報は自分たちの発見だと説明しています。</p>
+<p>国家情報長官のジェイ・クレイトン氏も、エックスに声明を投稿しました。企業と連邦政府の協力は国家安全保障に不可欠だという内容です。なお、アマゾン、グーグル、アップル、マイクロソフトなど大手8社は、政府の耐量子暗号移行の呼びかけを支持しています。ただし、グーグルは今回のオープンエーアイとアンソロピックの共同声明には加わっていません。</p>
+<p>両社は声明の中で、米国のエーアイ企業に暗号研究を禁じるような規制には反対する立場も示しました。その理由として、米国の研究所だけが研究しているわけではない、と述べています。</p>
+<h3
+id="アクシオスが報じた研究の一時停止要請">アクシオスが報じた研究の一時停止要請</h3>
+<p>翌12月6日、アクシオスは匿名の関係者の話として、さらに踏み込んだ内容を報じました。アンソロピックとオープンエーアイ、そして程度は小さいもののグーグルは、暗号の解読に役立ちうる数学で、予想より速い進展があったとエヌエスエーなどに伝えていたといいます。報告先には、商務省のエーアイ標準・イノベーションセンターも含まれます。</p>
+<p>アクシオスによると、各社はまだ暗号を破ってはいません。しかし、十分な計算資源を投じれば破れる可能性があると考えているとされます。これを受けて政権は、3社に暗号関連の研究を一時停止するよう求めたと報じられました。ただし、すべての社が応じたかどうかは不明です。情報機関は、中国がこの研究成果を盗むことを懸念しているとも伝えられています。</p>
+<p>重要な点は、この一時停止要請や、エヌエスエーが未公開モデルを公表以上に詳しく審査しているという話が、アクシオスの匿名情報源だけに基づいていることです。現時点で、エヌエスエーや各社からの公式な確認は出ていません。また、ロイターは別に、エヌエスエーが機密性の高い暗号研究に携わる研究者への資格審査や、重大な暗号解読の成果を事前に通知させる仕組みを検討していると報じています。</p>
+<h3 id="市場と各組織への波及">市場と各組織への波及</h3>
+<p>影響は市場にも及びました。ビットコインは12月4日、2024年以来初めて5万ドルを割り込みました。エーアイや量子技術が暗号資産を支える暗号を脅かすという懸念が、売りの一因とされています。暗号資産取引所のバイナンスは、エーアイによる暗号への脅威に備えるため、1000万ドル規模の支援プログラムを立ち上げました。ただし、今回の弱点がブロックチェーンにどう影響するかは、対象の標準が明かされていないため判断できません。</p>
+<p>他の組織も移行を急いでいます。クラウドフレアは、自社の耐量子暗号への移行目標を2029年から2027年に前倒ししました。一方、英国の国家サイバーセキュリティセンターは、重要インフラの更新目標を2031年としており、今回の米国企業の動きとは時間軸に開きがあります。</p>
+<p>まとめると、両社は差し迫った脅威はないとしつつ、自社の移行を数年単位で前倒ししました。この行動と説明の間の差が、どの暗号がどの程度弱いのかという肝心の情報が伏せられたままの現状を、よく表しています。</p>
+    </div>
+  </article>
+  <footer>このページは静的HTMLとして生成されています。</footer>
+</div>
